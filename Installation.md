@@ -10,13 +10,13 @@ Sol has the ability vary planet texture resolution per-system, because of this, 
 
 ### It is recommended that most users use CKAN to install Sol.
 
-- [CKAN / RP-1]()
-- [CKAN / Real]()
-- [CKAN / Quarter]()
-- [CKAN / Stockalike]()
-- [CKAN / Custom]()
-- [Manual Install]()
-- [Preset Information]()
+- [CKAN / RP-1](https://github.com/RSS-Reborn/Sol-Configs/wiki/Installation#ckan--rp-1)
+- [CKAN / Real](https://github.com/RSS-Reborn/Sol-Configs/wiki/Installation#ckan--real)
+- [CKAN / Quarter](https://github.com/RSS-Reborn/Sol-Configs/wiki/Installation#ckan--real)
+- [CKAN / Stockalike](https://github.com/RSS-Reborn/Sol-Configs/wiki/Installation#ckan--real)
+- [CKAN / Custom](https://github.com/RSS-Reborn/Sol-Configs/wiki/Installation#ckan--real)
+- [Manual Install](https://github.com/RSS-Reborn/Sol-Configs/wiki/Installation#ckan--real)
+- [Preset Information](https://github.com/RSS-Reborn/Sol-Configs/wiki/Installation#ckan--real)
 
 
 ---
