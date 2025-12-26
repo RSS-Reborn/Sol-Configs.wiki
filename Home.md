@@ -1,6 +1,6 @@
 # Welcome to the Sol wiki!
 
-<img width="960" height="590" alt="image" src="https://github.com/user-attachments/assets/d824e351-b38c-40d3-9a76-a06879ec020b" />
+![Europe](https://github.com/user-attachments/assets/c9fcd612-f164-48d7-b8dd-5c103bde4ea0)
 
 
 This page serves as a hub for everything Sol-related, and this wiki will function as the de facto website until a permanent one is implemented.
@@ -10,7 +10,8 @@ This page serves as a hub for everything Sol-related, and this wiki will functio
 ---
 
 ### New to Sol?
-<img width="960" height="402" alt="image" src="https://github.com/user-attachments/assets/15c73764-ffda-4052-8673-50bca6bd4d34" />
+![van](https://github.com/user-attachments/assets/3d3bc311-3eaa-4af1-9398-61b41c66886f)
+
 
 *- image by vanlaukaus*
 
@@ -34,7 +35,8 @@ Sol is intended to be incredibly flexible, allowing users to configure it to bes
 
 ### Planetary Information & Technical Details
 
-<img width="960" height="590" alt="image" src="https://github.com/user-attachments/assets/37ff8936-c5b1-42c7-a389-fc73b86c273f" />
+![Jupiter](https://github.com/user-attachments/assets/94fd4a49-391c-4693-9adf-2075f743fb46)
+
 
 Interested in planetary data? Visit the [Sol Planetary Hub].
 
@@ -46,6 +48,7 @@ Interested in future plans? Visit [Sol Roadmap]
 
 
 ### Credits and Licensing Information:
-<img width="960" height="590" alt="image" src="https://github.com/user-attachments/assets/6b9e8007-1e4a-4e8d-abc3-a5519c3e1979" />
+![128k](https://github.com/user-attachments/assets/53a4bd7e-2b2c-4d02-bee6-d8eca309e1ba)
+
 
 Information about credits and licensing can be found here: [Credits] and [Licensing 
