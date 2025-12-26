@@ -40,6 +40,8 @@ Sol is intended to be incredibly flexible, allowing users to configure it to bes
 
 Interested in planetary data? Visit the [Sol Planetary Hub].
 
+Interested in launchsites? Visit the [Sol Launchsite Hub].
+
 Interested in technical details? Visit [Sol Technical Details].
 
 Interested in future plans? Visit [Sol Roadmap]
