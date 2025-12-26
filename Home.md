@@ -51,4 +51,4 @@ Interested in future plans? Visit [Sol Roadmap]
 ![128k](https://github.com/user-attachments/assets/53a4bd7e-2b2c-4d02-bee6-d8eca309e1ba)
 
 
-Information about credits and licensing can be found here: [Credits] and [Licensing 
+Information about credits and licensing can be found here: [Credits] and [Licensing]
