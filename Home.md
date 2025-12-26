@@ -19,7 +19,7 @@ Sol is intended to be a modern version alternative to RealSolarSystem and KSRSS,
 
 Sol features configs for EVE Volumetrics V5, Parallax Continued, Scatterer v0.09xx, Firefly, and much more.
 
-> You can find general information here: [General]
+> You can find general information here: [General](https://github.com/RSS-Reborn/Sol-Configs/wiki/General)
 >
 > You can find installation information here: [Installation]
 >
