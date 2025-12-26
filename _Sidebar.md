@@ -1,7 +1,7 @@
 # Player Information
 - [Home](https://github.com/RSS-Reborn/Sol-Configs/wiki)
   - [General](https://github.com/RSS-Reborn/Sol-Configs/wiki/General)
-  - [Installation]
+  - [Installation](https://github.com/RSS-Reborn/Sol-Configs/wiki/Installation)
   - [Compatibility]
   - [Comparison]
   - [Configuration]
