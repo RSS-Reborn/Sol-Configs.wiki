@@ -21,7 +21,7 @@ Sol features configs for EVE Volumetrics V5, Parallax Continued, Scatterer v0.09
 
 > You can find general information here: [General](https://github.com/RSS-Reborn/Sol-Configs/wiki/General)
 >
-> You can find installation information here: [Installation]
+> You can find installation information here: [Installation](https://github.com/RSS-Reborn/Sol-Configs/wiki/Installation)
 >
 > You can find compatibility information here: [Compatibility]
 >
