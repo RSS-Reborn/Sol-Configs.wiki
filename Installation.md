@@ -164,7 +164,7 @@ Sol has the ability vary planet texture resolution per-system, because of this, 
 >
 > Equatorial - Inclination of 28.73, tilted relative to Earth's tilt.
 > 
-> ICRF - uses the ICRF reference frame, tilted 23.52 degrees, the inclination here would come from axial tilt and LAN placement but due to KSP lacking axial tilt it causes problems for users as it doesn't pass over the equator.
+> ICRF - uses the ICRF reference frame, tilted 23.52 degrees, the inclination here would come from axial tilt and LAN placement but due to KSP lacking axial tilt it causes problems for users as it doesn't pass over Cape Canaveral like it would in real life.
 
 6. Install blackrack's volumetric clouds V5 manually, the V3 version on CKAN will not work.
 ---
