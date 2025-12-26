@@ -48,10 +48,15 @@ Another example of uniform quality in Sol is launch sites, which now feature hig
 
 As stated prior, uniformity is seen with parallax scatters and EVE configs. Titan now has several cloud layers and hazes, and various scatters to make exploration interesting. Earth has a diverse set of biomes and foliage, Ceres and Miranda have rock litter scattered about, Ryugu has boulders covering its surface; every object in Sol is treated as equally valuable.
 
+![titan](https://github.com/user-attachments/assets/b74b852f-2d0f-4419-9375-6b44de9e4776)
 
+
+---
 ![Pluto](https://github.com/user-attachments/assets/cae43889-8fe0-49b9-8021-cfcab6cb606f)
 
-Sol also features a variety of accuracy improvements, ranging from minor details to fixing massive flaws. I've worked hard to ensure that every object in the solar system properly aligns with its IAU-designated coordinate system, ensuring that when you teleport to a known mission location, it will accurately line up with the terrain. Many objects lacking DEMs now feature high-quality terrain models, and many objects that were previously rotated incorrectly are now properly aligned.
+*Taken at the same in-game time as the New Horizons Pluto Fly-by*
+
+Sol also features a variety of accuracy improvements, ranging from minor details to fixing massive flaws. I've worked hard to ensure that every object in the solar system properly aligns with its IAU-designated coordinate system. This guarantees that when you teleport to a known mission location, it will accurately line up with the terrain. Many objects lacking DEMs now feature high-quality terrain models, and many objects that were previously rotated incorrectly are now properly aligned.
 
 Orbital ephemeris has been updated from BK4 to J2000 to align with newer standards. Certain parameters, such as semi-major axis and eccentricity, are now century-long averages, while others remain instantaneous at the epoch. All of this works to ensure that if you fly a replica mission in Sol, you should see exactly what the real mission saw.
 
