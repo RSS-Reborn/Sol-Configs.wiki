@@ -13,7 +13,7 @@
 - [Technical Hub]
 - [Launchsite Hub]
 - [Roadmap]
-- [Changlog]
+- [Changelog]
 
 ---
 
