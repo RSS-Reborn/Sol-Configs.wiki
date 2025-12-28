@@ -1,4 +1,4 @@
-# Installation
+# Installation | DISCLAIMER: DO NOT FOLLOW THESE INSTRUCTIONS UNLESS THIS MESSAGE HAS BEEN REMOVED
 
 *This page is currently under active-development and is subject to change*
 
