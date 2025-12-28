@@ -51,6 +51,7 @@ Sol is intended to be as accurate as possible to our real system. For specific i
 - Is a major moon: Immediate add.
 - Visited by a spacecraft: Highly likely.
 - Interesting orbit: Increased likelihood.
+- Oribiting existing body: Increased likelihood.
 - Interesting geographical features: Somewhat increased likelihood.
 - Low amounts of imagery data: Highly unlikely.
 - Complex shape model: Highly unlikely.
