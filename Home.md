@@ -38,7 +38,7 @@ Sol is intended to be incredibly flexible, allowing users to configure it to bes
 ![Jupiter](https://github.com/user-attachments/assets/94fd4a49-391c-4693-9adf-2075f743fb46)
 
 
-Interested in planetary data? Visit the [Sol Planetary Hub].
+Interested in planetary data? Visit the [Planetary Data Hub](https://github.com/RSS-Reborn/Sol-Configs/wiki/Planetary-Data-Hub).
 
 Interested in launchsites? Visit the [Sol Launchsite Hub].
 
