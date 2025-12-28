@@ -28,6 +28,7 @@ This version of Sol is still in development and is technically a pre-release, th
 - RP-1 biomes addon is complete.
 - RO compatibility is confirmed.
 - Basic weather effects
+- Installation checker plugin.
 
 
 ---
