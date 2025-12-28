@@ -6,6 +6,15 @@ The goal of this hub is to provide users with physical and orbital data about ev
 
 Below you can find links to every object in Sol and detailed information on which each variable means.
 
+> [!TIP]
+> I've done my best to ensure units are presented when they might be ambiguous or relevant, values commonly used in KSP are:
+> - m - meters
+> - kg - kilograms
+> - deg - degrees
+> - u - unitless
+> - K - kelvin
+>
+> If you're interested in any of the details below check out the [Kopernicus wiki](https://kopernicuswiki.org/)
 ---
 
 ### System Overview
@@ -57,12 +66,12 @@ Sol is intended to be as accurate as possible to our real system. For specific i
 Orbits are defined by 7 different parameters in KSP, these are: semiMajorAxis, eccentricity, inclination, meanAnomalyAtEpochD. longitudeOfAscendingNode, argumentOfPeriapsis and epoch.
 
 You can roughly think of these as doing the following:
-- semiMajorAxis (meters): mean distance of the center from the center of the object.
-- eccentricity (unitless): the asymmetry Ap and Pe.
-- inclination (degrees): the tilt of the orbital plane.
-- meanAnomalyAtEpochD (degrees): how far along the orbit the satellite in degrees.
-- longitudeOfAscendingNode (degrees): where the orbital plane crosses the ecliptic.
-- argumentOfPeriapsis (degrees): where the periapsis is placed in the orbit.
+- semiMajorAxis (m): mean distance of the center from the center of the object.
+- eccentricity (u): the asymmetry Ap and Pe.
+- inclination (deg): the tilt of the orbital plane.
+- meanAnomalyAtEpochD (deg): how far along the orbit the satellite in degrees.
+- longitudeOfAscendingNode (deg): where the orbital plane crosses the ecliptic.
+- argumentOfPeriapsis (deg): where the periapsis is placed in the orbit.
 - epoch (seconds): when this state occurs
 
 In reality all of these values shift around due to gravitational influences of their neighbors, but due to limitations in the patched conics system they remain static in KSP. For this reason we split these parameters into mean and instantaneous values. 
@@ -80,9 +89,9 @@ In KSP celestial objects are defined by the following properties: radius, gravPa
 - gravParameter (m^3/s^2): is the mass of the object multiplied by the gravitational parameter.
 - rotationPeriod (rev/s): number of seconds per revolution 
 - initialRotation (deg): The location of the prime meridian relative to the "0-axis", which is defined by setting all orbital parameters to 0 and drawing a line as SMA approaches infinity.
-- isTidallyLocked (boolean): whether the object is tidally locked to its parent. The same hemisphere always faces the parent object.
-- albedo (unitless): percentage of sunlight diffusely reflected by the object.
-- emissivity (unitless): percentage of incident thermal light re-emitted by the object.
+- isTidallyLocked (bool): whether the object is tidally locked to its parent. The same hemisphere always faces the parent object.
+- albedo (u): percentage of sunlight diffusely reflected by the object.
+- emissivity (u): percentage of incident thermal light re-emitted by the object.
 
 ---
 
@@ -95,3 +104,38 @@ Each biome has an internal reference name, a display name with localization, a s
 
 > [!WARNING]
 > Kerbalism does not respect the science multiplier values for biomes.
+
+---
+
+### Science Values
+KSP features science multipliers for each scenario you may find yourself when dealing with an object, these are:
+- landedDataValue
+- inSpaceLowDataValue
+- inSpaceHighDataValue
+- flyingLowDataValue
+- flyingHighDataValue
+- recoveryValue
+- flyingAltitudeThreshold (m): point at which you are considered "flying high / flying low". 
+- spaceAltitudeThreshold (m) : point at which you are "in space high / in space low".
+
+---
+
+### Atmosphere Parameters
+
+KSP's atmosphere system has a weirdly complex temperature curve system allowing you to parameterize your atmosphere rather precisely.
+
+Atmospheres are defined by the following values:
+- oxygen (bool)
+- adiabaticIndex (u)
+- atmosphereDepth/maxAltitude (m)
+- atmosphereMolarMass (kg/mol)
+- pressureCurve (m,kPa)
+- temperatureSeaLevel (K)
+- temperatureCurve (m, K)
+- temperatureSunMultCurve (m, scalar)
+- temperatureLatitudeBiasCurve (deg, K)
+- temperatureLatitudeSunMultCurve (deg, K)
+- temperatureAxialSunBiasCurve (trueAnomaly: deg, K)
+- temperatureAxialSunMultCurve (trueAnomaly: deg, K)
+- temperatureEccentricityBiasCurve (trueAnomaly: rad/pi, K)
+
