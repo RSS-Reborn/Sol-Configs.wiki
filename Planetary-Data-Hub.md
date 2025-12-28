@@ -68,3 +68,14 @@ In reality all of these values shift around due to gravitational influences of t
 - semiMajorAxis, eccentricity and inclination are both averaged over a century of data points with a two day time interval between each point. 
 - meanAnomalyAtEpochD, longitudeOfAscendingNode, argumentOfPeriapsis are instantaneous at the epoch.
 - epoch is always 0 unless the data points for the celestial don't exist at 1951-Jan-01.
+
+---
+
+### Physical Parameters 
+In KSP celestial objects are defined by the following properties: radius, gravParameter, rotationPeriod, initialRotation.
+
+- Radius (m): is typically the minimum radius of the object, this is to avoid terrain being under 0m sea level as it can cause bugs with terrain rendering.
+- gravParameter (m^3/s^2): is the mass of the object multiplied by the gravitational parameter.
+- rotationPeriod (rev/s): number of seconds per revolution 
+- initialRotation (deg): The location of the prime meridian relative to the "0-axis", which is defined by setting all orbital parameters to 0 and drawing a line as SMA approaches infinity.
+- isTidallyLocked (boolean): whether the object is tidally locked to its parent. The same hemisphere always faces the parent object.
