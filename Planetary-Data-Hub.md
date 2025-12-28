@@ -4,6 +4,8 @@ Welcome to the Sol planetary data hub.
 
 The goal of this hub is to provide users with physical and orbital data about every celestial object in Sol.
 
+Below you can find links to every object in Sol and detailed information on which each variable means.
+
 ---
 
 ### System Overview
@@ -79,3 +81,17 @@ In KSP celestial objects are defined by the following properties: radius, gravPa
 - rotationPeriod (rev/s): number of seconds per revolution 
 - initialRotation (deg): The location of the prime meridian relative to the "0-axis", which is defined by setting all orbital parameters to 0 and drawing a line as SMA approaches infinity.
 - isTidallyLocked (boolean): whether the object is tidally locked to its parent. The same hemisphere always faces the parent object.
+- albedo (unitless): percentage of sunlight diffusely reflected by the object.
+- emissivity (unitless): percentage of incident thermal light re-emitted by the object.
+
+---
+
+### Biome Parameters
+In KSP each body has a biome map that specifies different geographical regions. These different geographical regions influence science reports and scatter spawning.
+
+In Sol, biomes are encoded into an R8 array meaning each pixel only uses a single byte of information allowing for up to 256 different biomes.
+
+Each biome has an internal reference name, a display name with localization, a science multiplier, and a color which matches an indexed color on the map.
+
+> [!WARNING]
+> Kerbalism does not respect the science multiplier values for biomes.
