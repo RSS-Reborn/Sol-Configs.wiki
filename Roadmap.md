@@ -12,6 +12,7 @@ This version of Sol is still in development and is technically a pre-release, th
 - Scatter blockers are added for completed launchsites.
 - Fix DZ Hammaguir.
 - Add scatter blockers specifically for RSS-CanaveralHD.
+- Compatibility with Parallax_StockPlanetTextures.
 
 ---
 
