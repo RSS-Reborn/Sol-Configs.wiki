@@ -9,7 +9,7 @@
 ---
 
 # Planets & Technical
-- [Planet Hub]
+- [Planet Hub](https://github.com/RSS-Reborn/Sol-Configs/wiki/Planetary-Data-Hub)
 - [Technical Hub]
 - [Launchsite Hub]
 - [Roadmap]
