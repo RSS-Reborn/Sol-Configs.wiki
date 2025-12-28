@@ -193,6 +193,7 @@ If you are using RP-1, install it via CKAN now.
   - Ensure that you have [KSPBurst](<https://github.com/KSPModdingLibs/KSPBurst/releases/tag/v1.5.5.2>) and [Harmony](<https://github.com/KSPModdingLibs/HarmonyKSP/releases/tag/2.2.1.0>)
 - Install blackrack's [RaymarchedVolumetricClouds](<https://www.patreon.com/c/blackrack/posts>) (V5)
 - Install [KSPTextureLoader](<https://github.com/Phantomical/KSPTextureLoader/releases>) 
+- Install [AdvancedPQSTools](https://github.com/CharonSSS/AdvancedPQSTools/releases)
 
 Download the package at the resolution you want, hit the "continue to:" link to bring you to the next page
 - <https://github.com/RSS-Reborn/Sol-Configs/releases>
