@@ -1,0 +1,70 @@
+# Sol Planetary Data Hub
+
+Welcome to the Sol planetary data hub. 
+
+The goal of this hub is to provide users with physical and orbital data about every celestial object in Sol.
+
+---
+
+### System Overview
+
+Sol is split up into 11 different 'sectors' with each sector hosting their own hub.
+
+[SystemMapImage]
+
+Sectors:
+- [Sol]
+- [Mercury]
+- [Venus]
+- [Earth System]
+- [Mars System]
+- [Jupiter System]
+- [Saturn System]
+- [Uranus System]
+- [Neptune System]
+- [Asteroid Belt]
+- [Kuiper Belt]
+
+---
+
+### System Information
+
+The epoch of the solar system in Sol is 1951-Jan-01 00:00:00.000 UTC. This means the pacific starts facing towards the sun at the beginning of the game and Greenwich England is facing roughly toward the anti-solar point. 
+
+> [!NOTE]
+> Unlike RealSolarSystem which specifies time at the beginning of the BK4 reference epoch and runs time forward, Sol doesn't do this and elects to provide orbital parameters for the instant the system starts. 
+
+Sol is intended to be as accurate as possible to our real system. For specific interest on why specific celestials have been added to Sol and why some haven't you can read the blog [Choosing What to Add to Sol]. Generally though celestials were selected off of the following critera:
+
+- Is a major planet: Immediate add.
+- Is a major moon: Immediate add.
+- Visited by a spacecraft: Highly likely.
+- Interesting orbit: Increased likelihood.
+- Interesting geographical features: Somewhat increased likelihood.
+- Low amounts of imagery data: Highly unlikely.
+- Complex shape model: Highly unlikely.
+- Mean radius smaller than 450m~: Impossible.
+
+
+---
+
+### Orbital Parameters
+<img width="555" height="500" alt="image" src="https://github.com/user-attachments/assets/d2ba1d68-0983-4c3c-a036-59fbe42aba73" />
+
+
+Orbits are defined by 7 different parameters in KSP, these are: semiMajorAxis, eccentricity, inclination, meanAnomalyAtEpochD. longitudeOfAscendingNode, argumentOfPeriapsis and epoch.
+
+You can roughly think of these as doing the following:
+- semiMajorAxis (meters): mean distance of the center from the center of the object.
+- eccentricity (unitless): the asymmetry Ap and Pe.
+- inclination (degrees): the tilt of the orbital plane.
+- meanAnomalyAtEpochD (degrees): how far along the orbit the satellite in degrees.
+- longitudeOfAscendingNode (degrees): where the orbital plane crosses the ecliptic.
+- argumentOfPeriapsis (degrees): where the periapsis is placed in the orbit.
+- epoch (seconds): when this state occurs
+
+In reality all of these values shift around due to gravitational influences of their neighbors, but due to limitations in the patched conics system they remain static in KSP. For this reason we split these parameters into mean and instantaneous values. 
+
+- semiMajorAxis, eccentricity and inclination are both averaged over a century of data points with a two day time interval between each point. 
+- meanAnomalyAtEpochD, longitudeOfAscendingNode, argumentOfPeriapsis are instantaneous at the epoch.
+- epoch is always 0 unless the data points for the celestial don't exist at 1951-Jan-01.
