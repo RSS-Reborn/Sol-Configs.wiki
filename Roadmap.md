@@ -48,7 +48,7 @@ This version of Sol is still in development and is technically a pre-release, th
 - Citylights
 - Wildfires
 - Shooting stars
-- Dust storms
+- Dust storms, saharan dust
 - Complex weather effects, hurricanes
 - Updated thermosphere model (NRLMSIS)
 - Updated magnetosphere model (IGRF)
@@ -56,5 +56,22 @@ This version of Sol is still in development and is technically a pre-release, th
 - Volcanic plumes
 - High altitude wind models
 
+---
 
+### 1.2v - Saturn Artpass
+- Gas giant photometric model
+- Updated rings photometric model
+- Volumetric rings
+- Oblate atmosphere model
+- Volumetric clouds
+- Dynamic bands
 
+---
+
+### 1.3v - Luna Artpass
+- Terrain detail update (Craters, Regolith detail, Tectonic detail, Mares detail, volcanic detail)
+- New parallax terrain textures
+- Custom parallax scatters
+- Geological biome map
+- High resolution gravity model addon
+- 184k tiled heightmap addon
