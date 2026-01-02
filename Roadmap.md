@@ -73,6 +73,7 @@ This version of Sol is still in development and is technically a pre-release, th
 - Dynamic bands.
 - Updated rings and albedo maps.
 - Seasonal atmospheric changes.
+- Occasional global storms
 
 ---
 
