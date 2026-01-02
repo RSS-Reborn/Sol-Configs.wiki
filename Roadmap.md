@@ -64,12 +64,14 @@ This version of Sol is still in development and is technically a pre-release, th
 ---
 
 ### 1.2v - Saturn Artpass
-- Gas giant photometric model
-- Updated rings photometric model
-- Volumetric rings
-- Oblate atmosphere model
-- Volumetric clouds
-- Dynamic bands
+- Gas giant photometric model.
+- Updated rings photometric model.
+- Volumetric rings.
+- Oblate atmosphere model.
+- Volumetric clouds.
+- Dynamic bands.
+- Updated rings and albedo maps.
+- Seasonal atmospheric changes.
 
 ---
 
