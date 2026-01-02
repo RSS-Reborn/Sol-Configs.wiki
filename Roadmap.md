@@ -13,6 +13,9 @@ This version of Sol is still in development and is technically a pre-release, th
 - Fix DZ Hammaguir.
 - Add scatter blockers specifically for RSS-CanaveralHD.
 - Compatibility with Parallax_StockPlanetTextures.
+- Fix CanaveralPads patch.
+- Eros scatter and surge textures are scaled to proper texture resolutions.
+- Existing textures are reimported into assetbundles to remove artifacts and to fix flipped icons.
 
 ---
 
