@@ -58,6 +58,7 @@ This version of Sol is still in development and is technically a pre-release, th
 - Updated thermosphere model (NRLMSIS)
 - Updated magnetosphere model (IGRF)
 - Updated ionosphere model (IRI)
+- Updated high-altitude magnetosphere model (T01)
 - Volcanic plumes
 - High altitude wind models
 
