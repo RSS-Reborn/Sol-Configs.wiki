@@ -4,9 +4,8 @@ This a list of my future plans for Sol. These features may or may not happen but
 
 ---
 
-### Current Version: v0.9.2 - Launchsites V1
+###  v0.9.3 - Launchsites V1 Patches
 
-This version of Sol is still in development and is technically a pre-release, the following changes need to happen for a full public release:
 - Parallax Continued creates a public release with KSPTextureLoader Support.
 - AdvancedPQSTools is removed from Sol-Configs and published under its proper repository.
 - Scatter blockers are added for completed launchsites.
@@ -19,7 +18,7 @@ This version of Sol is still in development and is technically a pre-release, th
 
 ---
 
-### v0.9.3 - Launchsites V2
+### v0.9.4 - Launchsites V2
 - All launchsites are completed with topography and blockers.
 - Optimization patch is updated to support the latest version.
 - 32k, 64k, 128k packs are finished and operational.
