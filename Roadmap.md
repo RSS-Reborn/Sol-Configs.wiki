@@ -3,22 +3,20 @@
 This a list of my future plans for Sol. These features may or may not happen but they are something I would like to look into at some point.
 
 ---
-
-###  v0.9.3 - Launchsites V1 Patches
-
-- Parallax Continued creates a public release with KSPTextureLoader Support.
-- AdvancedPQSTools is removed from Sol-Configs and published under its proper repository.
-- Scatter blockers are added for completed launchsites.
-- Fix DZ Hammaguir.
-- Add scatter blockers specifically for RSS-CanaveralHD.
-- Compatibility with Parallax_StockPlanetTextures.
-- Fix CanaveralPads patch.
-- Eros scatter and surge textures are scaled to proper texture resolutions.
-- Existing textures are reimported into assetbundles to remove artifacts and to fix flipped icons.
+### v0.9.4 - Bug fixes
+- Biome map colors are correctly assigned
+- Scatter blockers are done on all completed launchsites
+- VertexMitchellNetravaliHeightMap16 has been deprecated 
+- KSC patches have been removed from RSS-CanaveralHD patches
+- Various launchsite fixes
+- Palm trees no longer spawn in hot deserts
+- Slightly increased Earth's atmosphere's visual density
+- Adjusted Neptune's pole axis
+- Fixed TextureReplacer config
+- Added patch to disable the maneuver tool by default
 
 ---
-
-### v0.9.4 - Launchsites V2
+### v0.9.5 - Launchsites V2
 - All launchsites are completed with topography and blockers.
 - Optimization patch is updated to support the latest version.
 - 32k, 64k, 128k packs are finished and operational.
