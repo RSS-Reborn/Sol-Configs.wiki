@@ -45,6 +45,9 @@ The epoch of the solar system in Sol is 1951-Jan-01 00:00:00.000 UTC. This means
 > [!NOTE]
 > Unlike RealSolarSystem which specifies time at the beginning of the BK4 reference epoch and runs time forward, Sol doesn't do this and elects to provide orbital parameters for the instant the system starts. 
 
+> [!NOTE]
+> Sol is considered complete from a system composition perspective, select bodies may be considered in the future but these will be special cases. If you're in need of more celestial objects you can check out [RSS-Origin V2].
+
 Sol is intended to be as accurate as possible to our real system. For specific interest on why specific celestials have been added to Sol and why some haven't you can read the blog [Choosing What to Add to Sol]. Generally though celestials were selected off of the following critera:
 
 - Is a major planet: Immediate add.
