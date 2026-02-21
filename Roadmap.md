@@ -30,6 +30,7 @@ This a list of my future plans for Sol. These features may or may not happen but
   - Icy terrain
   - Forest terrain
 - New parallax terrain textures
+- Improved + dynamic specular model
 - Custom parallax scatters
 - Better atmospheric data
 - Cloud revamp
