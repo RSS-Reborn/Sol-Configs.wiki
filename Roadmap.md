@@ -2,12 +2,6 @@
 
 This a list of my future plans for Sol. These features may or may not happen but they are something I would like to look into at some point.
 
----
-### v0.9.4 - Launchsites V2
-- All launchsites are completed with topography and blockers.
-- Optimization patch is updated to support the latest version.
-- 32k, 64k, 128k packs are finished and operational.
-
 
 ---
 
