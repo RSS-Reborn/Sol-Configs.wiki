@@ -23,7 +23,7 @@ Sol has the ability vary planet texture resolution per-system, because of this, 
 
 # CKAN / RP-1
 1. Search `RP-1 Express Install`, select it.
-2. Hit apply, when prompted with the option between `RealSolarSystem` and `Sol`, select the latter.
+2. Hit apply, when prompted with the option between the other graphics packs and `Sol Core`, select the latter.
 3. When prompted with a preset, select `RP-1`.
 4. You will then be prompted with a texture resolution for each system, the following are highly recommended:
 ```
